@@ -2,4 +2,4 @@
 
 This is a demo repository to practice Git commands, branching, and merging.
 
-This is our second update.
+This is the second update of the repository.
